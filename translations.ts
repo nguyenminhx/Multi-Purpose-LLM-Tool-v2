@@ -1,7 +1,7 @@
 export const translations = {
   en: {
     headerTitle: 'Multi-Purpose LLM Tool',
-    headerDescription: 'Your one-stop utility for text transformation with the power of Gemini.',
+    headerDescription: 'Ngo Quang Huy      2591305\nNguyen Phuc Minh 2591313\nMai Quoc Tuan       2591324',
     inputLabel: 'Enter your text',
     inputPlaceholder: 'Paste your article, code snippet, or question here...',
     instruction: 'What would you like to do?',
@@ -11,6 +11,9 @@ export const translations = {
     copyButton: 'Copy',
     responsePlaceholder: 'Your generated output will appear here.',
     loadingText: 'Generating response...',
+    historyTitle: 'History',
+    clearHistoryButton: 'Clear',
+    historyPlaceholder: 'Your past prompts will appear here.',
     tasks: {
       summarize: {
         label: 'Summarize',
@@ -36,7 +39,7 @@ export const translations = {
   },
   vn: {
     headerTitle: 'Công cụ LLM Đa Năng',
-    headerDescription: 'Tiện ích duy nhất của bạn để chuyển đổi văn bản với sức mạnh của Gemini.',
+    headerDescription: 'Ngo Quang Huy      2591305\nNguyen Phuc Minh 2591313\nMai Quoc Tuan       2591324',
     inputLabel: 'Nhập văn bản của bạn',
     inputPlaceholder: 'Dán bài viết, đoạn mã, hoặc câu hỏi của bạn vào đây...',
     instruction: 'Bạn muốn làm gì?',
@@ -46,6 +49,9 @@ export const translations = {
     copyButton: 'Sao chép',
     responsePlaceholder: 'Kết quả của bạn sẽ xuất hiện ở đây.',
     loadingText: 'Đang tạo phản hồi...',
+    historyTitle: 'Lịch sử',
+    clearHistoryButton: 'Xóa hết',
+    historyPlaceholder: 'Các yêu cầu trước đây của bạn sẽ xuất hiện ở đây.',
     tasks: {
       summarize: {
         label: 'Tóm tắt',
