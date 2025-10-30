@@ -1,0 +1,5 @@
+{
+  "name": "Multi-Purpose LLM Tool",
+  "description": "A versatile single-page web application that uses the Gemini API to perform various text-based tasks like summarization, translation, explanation, keyword extraction, and code generation based on user input.",
+  "requestFramePermissions": []
+}
